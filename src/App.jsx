@@ -2,7 +2,6 @@ import { useState, useCallback } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
-import './App.css'
 
 function App() {
   const [length, setLength] = useState(8)
@@ -27,7 +26,8 @@ function App() {
   }, [length, numberAllowed, charAllowed, setPassword])
   return (
     <>
-      <div className='w-full h-screen flex justify-center items-center bg-[#0f172a]'>
+      <div className='w-full max-w-md mx-auto shadow-md rounded-lg px-4 my-8 text-orange-400 bg-gray-800'>
+        test
         
       </div>
     </>
