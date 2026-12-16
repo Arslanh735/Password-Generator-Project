@@ -23,12 +23,13 @@ function App() {
       let char = Math.floor(Math.random() * str.length + 1)
       pass += str.charAt(char)
     }
+    setPassword(pass)
   }, [length, numberAllowed, charAllowed, setPassword])
   return (
     <>
-      <h1 className="text-4xl text-center text-white font-bold mt-10">
-        Password Generator
-      </h1>
+      <div className='w-full h-screen flex justify-center items-center bg-[#0f172a]'>
+        
+      </div>
     </>
   )
 }
